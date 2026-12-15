@@ -44,6 +44,12 @@ Personal projects listed here are all intended to be part of a cohesive toolchai
 ## Academic History
 ### MSECE, Purdue University, Aug 2025 - May 2027
 Relevant Coursework:
+* Advanced Computer Systems: Parallel Computer Architecture (Spring 2027)
+    * Further extension of undergraduate and graduate courses on computer architecture, with a more specific focus on multi-core and networked systems, and topics such as advanced cache coherency protocols.
+* Programmable Accelerator Architectures (Spring 2027)
+    * Extension of courses on computer architecture, with a focus on many-core accelerators as opposed to general purpose CPUs. Topics covered are primarily in the field of GPGPU design and CUDA programming.
+* ML Systems: Optimizing Compilers for AI (Spring 2027)
+    * Extension of computer architecture and compilers courses with a focus on optimizing compilers for machine learning applications.
 * Computer Architecture (Fall 2026)
     * Extension of undergraduate computer architecture, including new topics of out-of-order processing, and pivoting project work from Verilog development to C simulation utilizing the Gem5 simulator.
 * Algorithms and Complexity (Fall 2026)
