@@ -27,6 +27,12 @@ Personal projects listed here are all intended to be part of a cohesive toolchai
     </button>
 </a>
 
+<a href="youtube_teaser.html">
+    <button>
+        Additional Educational Projects
+    </button>
+</a>
+
 ### Updates
 <a href="Milestone_1.html">
     <button>
